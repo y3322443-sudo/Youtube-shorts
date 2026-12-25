@@ -355,7 +355,7 @@ def render(content):
         # gTTS requires internet access and may occasionally fail.
         gTTS(
             text=scene["voice"],
-            lang="en",
+            lang="ar",
             slow=False
         ).save(str(audio))
 
